@@ -53,9 +53,7 @@ CREATE TABLE `employees` (
 -- Dumping data untuk tabel `employees`
 --
 
-INSERT INTO `employees` (`id`, `name`, `salary`, `position_id`, `created_at`, `updated_at`) VALUES
-(3, 'SUPREMA', 20000.00, 1, '2025-01-15 01:18:48', '2025-01-15 01:18:48'),
-(6, 'Siro Sanjaya', 4000000.00, 1, '2025-01-17 05:14:00', '2025-01-17 05:14:00');
+-- Employee seed rows intentionally omitted from this public dump. Add fictional local demo records when needed;
 
 -- --------------------------------------------------------
 
